@@ -21,6 +21,16 @@
 
 ---
 
+## 📸 Bildschirmfotos
+
+<p align="center">
+<a href="screenshots/01.png"><img src="screenshots/01.png" width="49%" alt="Tresor mit Ordnern und Einträgen" title="Tresor mit Ordnern und Einträgen"></a>
+<a href="screenshots/02.png"><img src="screenshots/02.png" width="49%" alt="Passwort-Generator" title="Passwort-Generator"></a>
+<a href="screenshots/03.png"><img src="screenshots/03.png" width="49%" alt="Einstellungen" title="Einstellungen"></a>
+<a href="screenshots/04.png"><img src="screenshots/04.png" width="49%" alt="Sicherheitscheck: schwache und doppelte Passwörter" title="Sicherheitscheck: schwache und doppelte Passwörter"></a>
+<a href="screenshots/05.png"><img src="screenshots/05.png" width="49%" alt="Windows verwalten: Anmeldungen, WLAN, Passkeys" title="Windows verwalten: Anmeldungen, WLAN, Passkeys"></a>
+</p>
+
 ## 📖 Über GLX Passwortmanager Windows
 
 Webseiten, Programme, Netzlaufwerke, WLAN, Server, Zahlungskarten und Zwei-Faktor-Codes, sicher verschlüsselt an einem Ort. Entsperren mit Tresor-Passwort, PIN oder Windows Hello.

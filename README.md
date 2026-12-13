@@ -21,6 +21,16 @@
 
 ---
 
+## 📸 Screenshots
+
+<p align="center">
+<a href="screenshots/01.png"><img src="screenshots/01.png" width="49%" alt="Vault with folders and entries" title="Vault with folders and entries"></a>
+<a href="screenshots/02.png"><img src="screenshots/02.png" width="49%" alt="Password generator" title="Password generator"></a>
+<a href="screenshots/03.png"><img src="screenshots/03.png" width="49%" alt="Settings" title="Settings"></a>
+<a href="screenshots/04.png"><img src="screenshots/04.png" width="49%" alt="Security check: weak and reused passwords" title="Security check: weak and reused passwords"></a>
+<a href="screenshots/05.png"><img src="screenshots/05.png" width="49%" alt="Manage Windows: credentials, Wi-Fi, passkeys" title="Manage Windows: credentials, Wi-Fi, passkeys"></a>
+</p>
+
 ## 📖 About GLX Passwortmanager Windows
 
 Websites, programs, network drives, Wi-Fi, servers, payment cards and two-factor codes, safely encrypted in one place. Unlock with your vault password, a PIN or Windows Hello.
